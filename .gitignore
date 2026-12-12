@@ -1,0 +1,7 @@
+node_modules/
+data/
+.env*
+config/*.local.json
+plugins/*
+!plugins/example.mjs
+*.log

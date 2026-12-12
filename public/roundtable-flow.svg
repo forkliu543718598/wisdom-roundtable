@@ -1,0 +1,719 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" width="1600" height="940" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">
+
+  <defs>
+
+    <filter id="shadow" x="-6%" y="-6%" width="112%" height="116%">
+
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.07"/>
+
+    </filter>
+
+    <filter id="shadowSm" x="-8%" y="-8%" width="116%" height="120%">
+
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+
+    </filter>
+
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+
+      <stop offset="0%" stop-color="#1e3a8a"/>
+
+      <stop offset="55%" stop-color="#3730a3"/>
+
+      <stop offset="100%" stop-color="#6d28d9"/>
+
+    </linearGradient>
+
+    <linearGradient id="anonGrad" x1="0" y1="0" x2="0" y2="1">
+
+      <stop offset="0%" stop-color="#7c3aed"/>
+
+      <stop offset="100%" stop-color="#4f46e5"/>
+
+    </linearGradient>
+
+    <linearGradient id="chairGrad" x1="0" y1="0" x2="0" y2="1">
+
+      <stop offset="0%" stop-color="#d97706"/>
+
+      <stop offset="100%" stop-color="#b45309"/>
+
+    </linearGradient>
+
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b82f6"/>
+
+    </marker>
+
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+
+    </marker>
+
+    <marker id="arrPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+
+    </marker>
+
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+
+    </marker>
+
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+
+    </marker>
+
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+
+    </marker>
+
+  </defs>
+
+
+
+  <!-- Crisp Light Background -->
+
+  <rect width="1600" height="940" fill="#f8fafc" rx="18"/>
+
+
+
+  <!-- Subtle Dot Grid -->
+
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+
+    <circle cx="2" cy="2" r="1" fill="#cbd5e1" opacity="0.45"/>
+
+  </pattern>
+
+  <rect width="1600" height="940" fill="url(#dots)" rx="18"/>
+
+
+
+  <!-- Top Title Bar -->
+
+  <rect x="28" y="22" width="1544" height="74" rx="14" fill="url(#topBar)" filter="url(#shadow)"/>
+
+  <text x="56" y="55" fill="#ffffff" font-size="25" font-weight="800">智慧圆桌（AI Roundtable）　从一个问题到一份会议纪要</text>
+
+  <text x="56" y="80" fill="#dbeafe" font-size="13.5">四席仅为示意，实际可选 2–12 席　提出议题 → 独立作答 → 匿名互评 → 回应反例 → 评估共识 → 给出答案，记录分歧</text>
+
+  <rect x="1290" y="38" width="256" height="40" rx="20" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.35)"/>
+
+  <text x="1418" y="63" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">🔒 只讨论 · 不执行外部操作</text>
+
+
+
+  <!-- ==================== STAGE COLUMN BACKDROPS ==================== -->
+
+  <!-- Col 1: Input & Stage 0 -->
+
+  <rect x="28" y="116" width="224" height="584" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <rect x="28" y="116" width="224" height="40" rx="14" fill="#ecfeff"/>
+
+  <text x="140" y="142" fill="#0e7490" font-size="14.5" font-weight="800" text-anchor="middle">Stage 0 · 提出议题</text>
+
+
+
+  <!-- Col 2: Stage 1 -->
+
+  <rect x="274" y="116" width="250" height="584" rx="16" fill="#ffffff" stroke="#dbeafe" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <rect x="274" y="116" width="250" height="40" rx="14" fill="#eff6ff"/>
+
+  <text x="399" y="142" fill="#1d4ed8" font-size="14.5" font-weight="800" text-anchor="middle">Stage 1 · 各自独立作答</text>
+
+
+
+  <!-- Col 3: Anonymizer -->
+
+  <rect x="546" y="116" width="164" height="584" rx="16" fill="#faf5ff" stroke="#ddd6fe" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <rect x="546" y="116" width="164" height="40" rx="14" fill="#ede9fe"/>
+
+  <text x="628" y="142" fill="#6d28d9" font-size="14.5" font-weight="800" text-anchor="middle">隐藏席位身份</text>
+
+
+
+  <!-- Col 4: Stage 2 -->
+
+  <rect x="732" y="116" width="252" height="584" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <rect x="732" y="116" width="252" height="40" rx="14" fill="#fffbeb"/>
+
+  <text x="858" y="142" fill="#b45309" font-size="14.5" font-weight="800" text-anchor="middle">Stage 2 · 交叉质疑</text>
+
+
+
+  <!-- Col 5: Stage 3 -->
+
+  <rect x="1006" y="116" width="262" height="584" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <rect x="1006" y="116" width="262" height="40" rx="14" fill="#ecfdf5"/>
+
+  <text x="1137" y="142" fill="#047857" font-size="14.5" font-weight="800" text-anchor="middle">Stage 3 · 回应与共识</text>
+
+
+
+  <!-- Col 6: Stage 4 -->
+
+  <rect x="1290" y="116" width="282" height="584" rx="16" fill="#ffffff" stroke="#fcd34d" stroke-width="1.8" filter="url(#shadow)"/>
+
+  <rect x="1290" y="116" width="282" height="40" rx="14" fill="#fef3c7"/>
+
+  <text x="1431" y="142" fill="#92400e" font-size="14.5" font-weight="800" text-anchor="middle">Stage 4 · 答案与纪要</text>
+
+
+
+  <!-- ==================== COL 1: INPUT + PREFLIGHT ==================== -->
+
+  <!-- User Topic Card -->
+
+  <rect x="46" y="176" width="188" height="96" rx="12" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.5" filter="url(#shadowSm)"/>
+
+  <text x="140" y="200" fill="#0369a1" font-size="14" font-weight="800" text-anchor="middle">👤 你想讨论什么？</text>
+
+  <text x="140" y="224" fill="#334155" font-size="12" text-anchor="middle">生活选择、创意、经营…</text>
+
+  <text x="140" y="244" fill="#334155" font-size="12" text-anchor="middle">可以补充背景和偏好</text>
+
+  <text x="140" y="262" fill="#0284c7" font-size="11.5" font-weight="700" text-anchor="middle">自由勾选 2–12 席</text>
+
+
+
+  <!-- Arrow down -->
+
+  <line x1="140" y1="272" x2="140" y2="306" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+
+
+  <!-- Preflight Probe Card -->
+
+  <rect x="46" y="312" width="188" height="128" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-width="1.5" filter="url(#shadowSm)"/>
+
+  <text x="140" y="336" fill="#0e7490" font-size="13.5" font-weight="800" text-anchor="middle">⚡ 准备讨论</text>
+
+  <!-- 4 green lights -->
+
+  <g font-size="11.5" fill="#1e293b">
+
+    <circle cx="68" cy="360" r="5.5" fill="#10b981"/><text x="80" y="364">明确要回答的问题</text>
+
+    <circle cx="68" cy="382" r="5.5" fill="#10b981"/><text x="80" y="386">添加 AI，测试首响</text>
+
+    <circle cx="68" cy="404" r="5.5" fill="#10b981"/><text x="80" y="408">勾选通过测试的席位</text>
+
+    <circle cx="68" cy="426" r="5.5" fill="#10b981"/><text x="80" y="430">检查只读环境</text>
+
+  </g>
+
+
+
+  <!-- Arrow down to diamond -->
+
+  <line x1="140" y1="440" x2="140" y2="476" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+
+
+  <!-- Diamond Gate 0 -->
+
+  <polygon points="140,482 208,524 140,566 72,524" fill="#fff7ed" stroke="#f97316" stroke-width="2" filter="url(#shadowSm)"/>
+
+  <text x="140" y="520" fill="#9a3412" font-size="12.5" font-weight="800" text-anchor="middle">准备</text>
+
+  <text x="140" y="537" fill="#9a3412" font-size="12" font-weight="700" text-anchor="middle">就绪？</text>
+
+
+
+  <!-- Gate 0 NO -> Pause -->
+
+  <line x1="140" y1="566" x2="140" y2="612" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrRed)"/>
+
+  <text x="150" y="593" fill="#dc2626" font-size="11.5" font-weight="700">否</text>
+
+  <rect x="48" y="618" width="184" height="58" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+
+  <text x="140" y="643" fill="#b91c1c" font-size="12.5" font-weight="800" text-anchor="middle">⏸ 暂停讨论</text>
+
+  <text x="140" y="663" fill="#991b1b" font-size="11.5" text-anchor="middle">查看原因，准备好后再继续</text>
+
+
+
+  <!-- Gate 0 YES -> Fan-out to 4 models in Stage 1 -->
+
+  <path d="M 208,524 L 246,524 L 246,350 L 262,350" fill="none" stroke="#3b82f6" stroke-width="2.2"/>
+
+  <text x="220" y="514" fill="#059669" font-size="12" font-weight="800">是</text>
+
+  <!-- Fan out branches -->
+
+  <path d="M 262,350 L 262,212 L 292,212" fill="none" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+  <path d="M 262,350 L 262,304 L 292,304" fill="none" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+  <path d="M 262,350 L 262,396 L 292,396" fill="none" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+  <path d="M 262,350 L 262,488 L 292,488" fill="none" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+
+
+  <!-- ==================== COL 2: STAGE 1 (4 PARALLEL MODELS) ==================== -->
+
+  <!-- Seat 1 -->
+
+  <rect x="296" y="176" width="206" height="72" rx="11" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6" filter="url(#shadowSm)"/>
+
+  <text x="312" y="200" fill="#1e40af" font-size="13.5" font-weight="800">席位 1 · 从体验出发</text>
+
+  <text x="312" y="220" fill="#475569" font-size="11.5">这件事会带来哪些改变？</text>
+
+  <text x="312" y="237" fill="#2563eb" font-size="11" font-weight="700">说清理由和真实感受</text>
+
+
+
+  <!-- Seat 2 -->
+
+  <rect x="296" y="268" width="206" height="72" rx="11" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6" filter="url(#shadowSm)"/>
+
+  <text x="312" y="292" fill="#166534" font-size="13.5" font-weight="800">席位 2 · 检查前提</text>
+
+  <text x="312" y="312" fill="#475569" font-size="11.5">哪些条件被当成了事实？</text>
+
+  <text x="312" y="329" fill="#15803d" font-size="11">区分已知和猜测</text>
+
+
+
+  <!-- Seat 3 -->
+
+  <rect x="296" y="360" width="206" height="72" rx="11" fill="#fefce8" stroke="#ca8a04" stroke-width="1.6" filter="url(#shadowSm)"/>
+
+  <text x="312" y="384" fill="#854d0e" font-size="13.5" font-weight="800">席位 3 · 探索新可能</text>
+
+  <text x="312" y="404" fill="#475569" font-size="11.5">还有别的理解方式吗？</text>
+
+  <text x="312" y="421" fill="#a16207" font-size="11">提出容易被忽略的选择</text>
+
+
+
+  <!-- Seat 4 -->
+
+  <rect x="296" y="452" width="206" height="72" rx="11" fill="#fdf2f8" stroke="#db2777" stroke-width="1.6" filter="url(#shadowSm)"/>
+
+  <text x="312" y="476" fill="#9d174d" font-size="13.5" font-weight="800">席位 4 · 看长远影响</text>
+
+  <text x="312" y="496" fill="#475569" font-size="11.5">眼前和以后有什么不同？</text>
+
+  <text x="312" y="513" fill="#be185d" font-size="11">比较得失和适用条件</text>
+
+
+
+  <!-- Stage 1 Gate Box -->
+
+  <rect x="292" y="556" width="214" height="120" rx="12" fill="#fef2f2" stroke="#f87171" stroke-width="1.6"/>
+
+  <text x="399" y="582" fill="#b91c1c" font-size="13.5" font-weight="800" text-anchor="middle">首轮独立，互不可见</text>
+
+  <text x="399" y="606" fill="#7f1d1d" font-size="12" text-anchor="middle">各席并行独立作答</text>
+
+  <text x="399" y="627" fill="#7f1d1d" font-size="12" text-anchor="middle">超时或失败席位离席</text>
+
+  <text x="399" y="648" fill="#dc2626" font-size="11.5" font-weight="700" text-anchor="middle">其余席位继续讨论</text>
+
+
+
+  <!-- Arrows Stage 1 -> Anonymizer -->
+
+  <line x1="502" y1="212" x2="562" y2="296" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrPurple)"/>
+
+  <line x1="502" y1="304" x2="562" y2="328" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrPurple)"/>
+
+  <line x1="502" y1="396" x2="562" y2="360" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrPurple)"/>
+
+  <line x1="502" y1="488" x2="562" y2="392" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrPurple)"/>
+
+
+
+  <!-- ==================== COL 3: ANONYMIZER ==================== -->
+
+  <rect x="564" y="254" width="128" height="186" rx="16" fill="url(#anonGrad)" filter="url(#shadow)"/>
+
+  <text x="628" y="294" fill="#ffffff" font-size="24" text-anchor="middle">🎭</text>
+
+  <text x="628" y="324" fill="#ffffff" font-size="15" font-weight="800" text-anchor="middle">匿名交换观点</text>
+
+  <text x="628" y="350" fill="#e9d5ff" font-size="12" text-anchor="middle">只显示席位代号</text>
+
+  <text x="628" y="372" fill="#e9d5ff" font-size="12" text-anchor="middle">打乱阅读顺序</text>
+
+  <rect x="580" y="392" width="96" height="32" rx="8" fill="rgba(255,255,255,0.2)"/>
+
+  <text x="628" y="413" fill="#ffffff" font-size="13" font-weight="800" text-anchor="middle">A · B · C · D</text>
+
+
+
+  <!-- Little Anonymous Plan Badges below -->
+
+  <g filter="url(#shadowSm)">
+
+    <rect x="568" y="472" width="54" height="32" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+
+    <text x="595" y="493" fill="#6d28d9" font-size="12.5" font-weight="800" text-anchor="middle">观点 A</text>
+
+    <rect x="634" y="472" width="54" height="32" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+
+    <text x="661" y="493" fill="#6d28d9" font-size="12.5" font-weight="800" text-anchor="middle">观点 B</text>
+
+    <rect x="568" y="514" width="54" height="32" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+
+    <text x="595" y="535" fill="#6d28d9" font-size="12.5" font-weight="800" text-anchor="middle">观点 C</text>
+
+    <rect x="634" y="514" width="54" height="32" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+
+    <text x="661" y="535" fill="#6d28d9" font-size="12.5" font-weight="800" text-anchor="middle">观点 D</text>
+
+  </g>
+
+  <text x="628" y="576" fill="#6d28d9" font-size="11.5" font-weight="700" text-anchor="middle">每席都能读到</text>
+
+  <text x="628" y="594" fill="#7c3aed" font-size="11.5" text-anchor="middle">全部匿名观点</text>
+
+
+
+  <!-- Arrow Anon -> Stage 2 -->
+
+  <line x1="692" y1="347" x2="748" y2="347" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arrPurple)"/>
+
+
+
+  <!-- ==================== COL 4: STAGE 2 (BLIND CROSS REVIEW) ==================== -->
+
+  <!-- Visual Cross-Critique Diagram Box -->
+
+  <rect x="752" y="176" width="212" height="270" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8" filter="url(#shadowSm)"/>
+
+  <text x="858" y="203" fill="#92400e" font-size="14" font-weight="800" text-anchor="middle">⚔️ 找出最有力的反例</text>
+
+
+
+  <!-- 4 Mini Nodes with Cross Arrows inside -->
+
+  <rect x="772" y="220" width="66" height="32" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+
+  <text x="805" y="241" fill="#92400e" font-size="12" font-weight="800" text-anchor="middle">席位 1</text>
+
+  <rect x="878" y="220" width="66" height="32" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+
+  <text x="911" y="241" fill="#92400e" font-size="12" font-weight="800" text-anchor="middle">席位 2</text>
+
+  <rect x="772" y="294" width="66" height="32" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+
+  <text x="805" y="315" fill="#92400e" font-size="12" font-weight="800" text-anchor="middle">席位 3</text>
+
+  <rect x="878" y="294" width="66" height="32" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+
+  <text x="911" y="315" fill="#92400e" font-size="12" font-weight="800" text-anchor="middle">席位 4</text>
+
+
+
+  <!-- Cross-critique lines -->
+
+  <line x1="838" y1="236" x2="876" y2="236" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <line x1="838" y1="310" x2="876" y2="310" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <line x1="805" y1="252" x2="805" y2="292" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <line x1="911" y1="252" x2="911" y2="292" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <line x1="834" y1="252" x2="882" y2="294" stroke="#d97706" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <line x1="882" y1="252" x2="834" y2="294" stroke="#d97706" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <circle cx="858" cy="273" r="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+
+  <text x="858" y="278" fill="#b45309" font-size="11" font-weight="800" text-anchor="middle">互评</text>
+
+
+
+  <!-- 3 Mandatory Tasks -->
+
+  <text x="768" y="354" fill="#78350f" font-size="12" font-weight="700">✓ 找到值得追问的判断</text>
+
+  <text x="768" y="378" fill="#b91c1c" font-size="12" font-weight="800">✓ 举出不成立的场景</text>
+
+  <text x="768" y="402" fill="#78350f" font-size="12" font-weight="700">✓ 解释为何会得出不同答案</text>
+
+  <text x="768" y="426" fill="#78350f" font-size="12" font-weight="700">✓ 提出更合理的解释</text>
+
+
+
+  <!-- Arrow down to Quorum Diamond -->
+
+  <line x1="858" y1="446" x2="858" y2="478" stroke="#d97706" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+
+
+  <!-- Quorum Diamond -->
+
+  <polygon points="858,484 940,530 858,576 776,530" fill="#fff7ed" stroke="#d97706" stroke-width="2" filter="url(#shadowSm)"/>
+
+  <text x="858" y="525" fill="#92400e" font-size="12.5" font-weight="800" text-anchor="middle">各席完成</text>
+
+  <text x="858" y="544" fill="#b45309" font-size="12.5" font-weight="800" text-anchor="middle">互评？</text>
+
+
+
+  <!-- Quorum NO -->
+
+  <line x1="858" y1="576" x2="858" y2="612" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrRed)"/>
+
+  <text x="868" y="598" fill="#dc2626" font-size="11.5" font-weight="700">否</text>
+
+  <rect x="756" y="618" width="204" height="58" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+
+  <text x="858" y="643" fill="#b91c1c" font-size="12" font-weight="800" text-anchor="middle">⏸ 保留已有发言</text>
+
+  <text x="858" y="663" fill="#991b1b" font-size="11.5" text-anchor="middle">不足两席则提前总结</text>
+
+
+
+  <!-- Quorum YES -> Stage 3 -->
+
+  <path d="M 940,530 L 976,530 L 976,306 L 1020,306" fill="none" stroke="#059669" stroke-width="2.4" marker-end="url(#arrGreen)"/>
+
+  <text x="952" y="520" fill="#059669" font-size="12" font-weight="800">是</text>
+
+  <rect x="945" y="388" width="56" height="46" rx="8" fill="#fef3c7" stroke="#f59e0b"/>
+
+  <text x="973" y="408" fill="#92400e" font-size="10.5" font-weight="700" text-anchor="middle">整理出</text>
+
+  <text x="973" y="424" fill="#92400e" font-size="10.5" font-weight="700" text-anchor="middle">候选稿</text>
+
+
+
+  <!-- ==================== COL 5: STAGE 3 (CONVERGENCE + SCORING) ==================== -->
+
+  <!-- Deliberation Card -->
+
+  <rect x="1024" y="176" width="226" height="196" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8" filter="url(#shadowSm)"/>
+
+  <text x="1137" y="203" fill="#065f46" font-size="14" font-weight="800" text-anchor="middle">💬 回应反例，修正立场</text>
+
+  <text x="1137" y="226" fill="#334155" font-size="12" text-anchor="middle">各席评价同一份候选答案</text>
+
+  <text x="1137" y="246" fill="#334155" font-size="12" text-anchor="middle">说明保留、修改或撤回的理由</text>
+
+
+
+  <!-- Visual Score Bars -->
+
+  <rect x="1040" y="262" width="194" height="94" rx="10" fill="#ffffff" stroke="#a7f3d0"/>
+
+  <text x="1052" y="282" fill="#047857" font-size="11.5" font-weight="800">认同度评分（节选）</text>
+
+  <text x="1052" y="302" fill="#334155" font-size="11">席位1</text>
+
+  <rect x="1090" y="292" width="104" height="10" rx="5" fill="#e2e8f0"/><rect x="1090" y="292" width="84" height="10" rx="5" fill="#10b981"/>
+
+  <text x="1200" y="302" fill="#047857" font-size="11" font-weight="800">8/10</text>
+
+  <text x="1052" y="322" fill="#334155" font-size="11">席位2</text>
+
+  <rect x="1090" y="312" width="104" height="10" rx="5" fill="#e2e8f0"/><rect x="1090" y="312" width="84" height="10" rx="5" fill="#10b981"/>
+
+  <text x="1200" y="322" fill="#047857" font-size="11" font-weight="800">8/10</text>
+
+  <text x="1052" y="342" fill="#334155" font-size="11">席位3</text>
+
+  <rect x="1090" y="332" width="104" height="10" rx="5" fill="#e2e8f0"/><rect x="1090" y="332" width="94" height="10" rx="5" fill="#10b981"/>
+
+  <text x="1200" y="342" fill="#047857" font-size="11" font-weight="800">9/10</text>
+
+
+
+  <!-- Arrow down to Traffic Light Judge -->
+
+  <line x1="1137" y1="372" x2="1137" y2="412" stroke="#059669" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+
+
+
+  <!-- Traffic Light Consensus Box -->
+
+  <rect x="1024" y="418" width="226" height="258" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8" filter="url(#shadowSm)"/>
+
+  <text x="1137" y="445" fill="#065f46" font-size="13.5" font-weight="800" text-anchor="middle">🚦 比较最低分与平均分</text>
+
+
+
+  <rect x="1040" y="462" width="194" height="58" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+
+  <circle cx="1062" cy="491" r="8" fill="#10b981"/>
+
+  <text x="1080" y="486" fill="#065f46" font-size="13" font-weight="800">强共识</text>
+
+  <text x="1080" y="505" fill="#047857" font-size="11.5">最低 ≥ 7 且平均 ≥ 8</text>
+
+
+
+  <rect x="1040" y="532" width="194" height="58" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <circle cx="1062" cy="561" r="8" fill="#f59e0b"/>
+
+  <text x="1080" y="556" fill="#92400e" font-size="13" font-weight="800">有条件共识</text>
+
+  <text x="1080" y="575" fill="#b45309" font-size="11.5">最低 ≥ 5 且平均 ≥ 6.5</text>
+
+
+
+  <rect x="1040" y="602" width="194" height="58" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+
+  <circle cx="1062" cy="631" r="8" fill="#ef4444"/>
+
+  <text x="1080" y="626" fill="#991b1b" font-size="13" font-weight="800">仍有分歧</text>
+
+  <text x="1080" y="645" fill="#b91c1c" font-size="11.5">其余情况，列明争议</text>
+
+
+
+  <!-- Arrow Stage 3 -> Chair (clean stepped elbow) -->
+
+  <path d="M 1250,547 L 1279,547 L 1279,274 L 1306,274" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrAmber)"/>
+
+
+
+  <!-- ==================== COL 6: STAGE 4 (CHAIR + DELIVERABLES) ==================== -->
+
+  <!-- Chair Card -->
+
+  <rect x="1310" y="176" width="242" height="196" rx="16" fill="url(#chairGrad)" filter="url(#shadow)"/>
+
+  <text x="1431" y="212" fill="#ffffff" font-size="24" text-anchor="middle">⚖️</text>
+
+  <text x="1431" y="240" fill="#ffffff" font-size="16" font-weight="800" text-anchor="middle">主持席综合判断</text>
+
+  <text x="1431" y="266" fill="#fef3c7" font-size="12" text-anchor="middle">对照原问题、理由、反例与回应</text>
+
+  <rect x="1328" y="282" width="206" height="74" rx="10" fill="rgba(255,255,255,0.16)"/>
+
+  <text x="1431" y="303" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">✗ 不靠票数决定对错</text>
+
+  <text x="1431" y="324" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">✓ 解释哪些理由改变了答案</text>
+
+  <text x="1431" y="345" fill="#fef08a" font-size="12" font-weight="700" text-anchor="middle">✓ 保留少数意见和不确定性</text>
+
+
+
+  <!-- Arrow down to Redact -->
+
+  <line x1="1431" y1="372" x2="1431" y2="412" stroke="#059669" stroke-width="2.4" marker-end="url(#arrGreen)"/>
+
+
+
+  <!-- Security Redaction Strip -->
+
+  <rect x="1310" y="418" width="242" height="46" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+
+  <text x="1431" y="446" fill="#334155" font-size="12.5" font-weight="800" text-anchor="middle">🛡 保存讨论记录与最终结论</text>
+
+
+
+  <!-- Arrows to 2 Outputs -->
+
+  <line x1="1380" y1="464" x2="1380" y2="500" stroke="#059669" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+  <line x1="1482" y1="464" x2="1482" y2="500" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+
+
+  <!-- Output 1: Markdown -->
+
+  <rect x="1310" y="506" width="242" height="92" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8" filter="url(#shadowSm)"/>
+
+  <text x="1328" y="532" fill="#065f46" font-size="13.5" font-weight="800">📄 答案与会议纪要</text>
+
+  <text x="1328" y="554" fill="#334155" font-size="11.5">先回答问题，再说明依据</text>
+
+  <text x="1328" y="573" fill="#334155" font-size="11.5">记录共识、分歧和适用条件</text>
+
+  <text x="1328" y="590" fill="#059669" font-size="11" font-weight="700">可下载纪要，随时回看</text>
+
+
+
+  <!-- Output 2: JSON -->
+
+  <rect x="1310" y="610" width="242" height="66" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6" filter="url(#shadowSm)"/>
+
+  <text x="1328" y="635" fill="#1e40af" font-size="13.5" font-weight="800">📦 分阶段发言记录</text>
+
+  <text x="1328" y="658" fill="#475569" font-size="11.5">独立观点 · 相互质疑 · 立场变化</text>
+
+
+
+  <!-- ==================== BOTTOM HORIZONTAL GOVERNANCE BAR ==================== -->
+
+  <rect x="28" y="724" width="1544" height="190" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <rect x="28" y="724" width="1544" height="36" rx="14" fill="#f1f5f9"/>
+
+  <text x="52" y="747" fill="#0f172a" font-size="14" font-weight="800">关于智慧圆桌，你可能想知道的四件事</text>
+
+
+
+  <!-- 4 Pillar Cards -->
+
+  <rect x="48" y="776" width="356" height="120" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+
+  <text x="68" y="804" fill="#1d4ed8" font-size="14" font-weight="800">1. 为什么先独立回答？</text>
+
+  <text x="68" y="830" fill="#334155" font-size="12.5">先听别人的结论，容易跟着走。</text>
+
+  <text x="68" y="852" fill="#334155" font-size="12.5">每一席都先写下自己的判断，</text>
+
+  <text x="68" y="874" fill="#1e40af" font-size="12.5" font-weight="700">再看匿名观点，专注理由本身。</text>
+
+
+
+  <rect x="424" y="776" width="356" height="120" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+
+  <text x="444" y="804" fill="#b45309" font-size="14" font-weight="800">2. 可以中途插话吗？</text>
+
+  <text x="444" y="830" fill="#334155" font-size="12.5">讨论前期可以追加背景或限制，</text>
+
+  <text x="444" y="852" fill="#334155" font-size="12.5">后续阶段会把补充内容纳入考虑。</text>
+
+  <text x="444" y="874" fill="#b45309" font-size="12.5" font-weight="700">也可以提前结束，生成阶段性纪要。</text>
+
+
+
+  <rect x="800" y="776" width="356" height="120" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+
+  <text x="820" y="804" fill="#047857" font-size="14" font-weight="800">3. 高分就代表正确吗？</text>
+
+  <text x="820" y="830" fill="#334155" font-size="12.5">分数反映各席对同一答案的认同度。</text>
+
+  <text x="820" y="852" fill="#334155" font-size="12.5">即使多数赞成，也要看最强反例。</text>
+
+  <text x="820" y="874" fill="#047857" font-size="12.5" font-weight="700">共识不能代替事实核查。</text>
+
+
+
+  <rect x="1176" y="776" width="376" height="120" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+
+  <text x="1196" y="804" fill="#6d28d9" font-size="14" font-weight="800">4. 哪些问题适合圆桌？</text>
+
+  <text x="1196" y="830" fill="#334155" font-size="12.5">小到周末怎么过，大到事业方向，</text>
+
+  <text x="1196" y="852" fill="#334155" font-size="12.5">也可以讨论创意、故事或人际关系。</text>
+
+  <text x="1196" y="874" fill="#6d28d9" font-size="12.5" font-weight="700">只需提出问题，不必先有方案。</text>
+
+</svg>

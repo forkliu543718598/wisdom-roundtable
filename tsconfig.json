@@ -1,0 +1,1 @@
+{"compilerOptions":{"module":"NodeNext","target":"ES2023","lib":["ES2023","DOM"],"jsx":"react-jsx","strict":true,"skipLibCheck":true,"noEmit":true}}
